@@ -22,6 +22,9 @@ on:
         type: choice
         options: [quick, full]
 
+permissions:
+  contents: read
+
 jobs:
   noise:
     runs-on: ubuntu-latest
